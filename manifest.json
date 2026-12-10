@@ -1,0 +1,8 @@
+{
+  "upstream": "https://github.com/itzzace/gta4-web",
+  "version": "v0.1.8",
+  "wasmUncompressedBytes": 65876122,
+  "wasmGzipBytes": 14352695,
+  "wgslShaderCount": 1364,
+  "wgslGzipBytes": 5511859
+}
